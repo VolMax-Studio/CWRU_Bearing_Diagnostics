@@ -7,6 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-7940-9539"
 title: "CWRU Bearing Diagnostics: Envelope Analysis and the Impulsiveness Gradient of Incipient Defects"
 version: 1.0.0
+doi: "10.5281/zenodo.20772397"
 license: "MIT"
 date-released: 2026-06-20
 url: "https://github.com/VolMax-Studio/CWRU_Bearing_Diagnostics"
