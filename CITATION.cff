@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Nestorov
+    given-names: Ivan
+    affiliation: "VolMax Studio Lab d.o.o."
+    orcid: "https://orcid.org/0009-0006-7940-9539"
+title: "CWRU Bearing Diagnostics: Envelope Analysis and the Impulsiveness Gradient of Incipient Defects"
+version: 1.0.0
+license: "MIT"
+date-released: 2026-06-20
+url: "https://github.com/VolMax-Studio/CWRU_Bearing_Diagnostics"
+abstract: >-
+  A reproduction study on the Case Western Reserve University (CWRU) Bearing
+  Data Center dataset (SKF 6205-2RS, 12 kHz drive-end, 0 HP, 0.007 inch
+  EDM-machined defects). A bandpass-filtered Hilbert-envelope / Squared
+  Envelope Spectrum pipeline localizes BPFO, BPFI, and BSF fault frequencies
+  on real measurements to within approximately 2 percent of theoretical values.
+  The study quantifies the physical asymmetry in envelope detectability through
+  time-domain impulsiveness: filtered kurtosis declines from outer-race faults
+  (4.75, sharp stationary impacts) to inner-race (2.63, load-zone modulated)
+  to rolling-element faults (approximately 0, non-impulsive due to ball slip),
+  with a healthy baseline showing no characteristic peak. Includes the full
+  Python implementation, real-data loader, and a physics-based synthetic
+  fallback for CI/offline pipeline validation. 17 passing tests.
+keywords:
+  - predictive maintenance
+  - vibration analysis
+  - envelope spectrum
+  - Hilbert transform
+  - spectral kurtosis
+  - bearing fault
+  - CWRU
+  - SKF 6205
+  - BPFO
+  - BPFI
+  - BSF
