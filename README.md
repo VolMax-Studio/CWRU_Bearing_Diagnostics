@@ -1,10 +1,13 @@
 # CWRU Bearing Diagnostics
 
+> [!IMPORTANT]
+> **Data Access Notice:** Due to licensing restrictions, Case Western Reserve University (CWRU) data files (`.mat` files) are not redistributable and cannot be packaged with this repository. The pipeline defaults to using **CWRU-compatible synthetic signals** modeled on the physical geometry of SKF 6205-2RS bearings to validate pipeline execution. To run the validation on real measurements, you must manually download the `.mat` files from the CWRU Bearing Data Center and place them in the `data/` directory before executing `python3 run_pipeline.py --real-data`.
+
 Bearing fault detection via Squared Envelope Spectrum (SES) on the Case Western Reserve University (CWRU) bearing dataset.
 
 **Two execution modes:**
-- With real CWRU data (`python3 run_pipeline.py --real-data`): results on actual lab measurements
-- Without data (default): CWRU-compatible synthetic signals for pipeline validation
+- **With real CWRU data** (`python3 run_pipeline.py --real-data`): Runs results on actual lab measurements (requires manual download).
+- **Without data (default)**: Runs validation using CWRU-compatible synthetic signals built from physical parameters.
 
 ---
 
