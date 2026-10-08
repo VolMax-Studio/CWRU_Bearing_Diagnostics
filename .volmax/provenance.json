@@ -1,0 +1,27 @@
+{
+  "baseline_commit": "4b1f40728e5fc8b5f32a9388423e6f737c29332f",
+  "baseline_tree": "ca4407e3a98bdf227302f76f0951d14d1397c989",
+  "behavior": {
+    "callbacks": false,
+    "executable": false,
+    "network_calls": false,
+    "telemetry": false
+  },
+  "canonical_url": "https://github.com/VolMax-Studio/CWRU_Bearing_Diagnostics",
+  "default_branch_at_recording": "main",
+  "license": {
+    "detected_spdx": "MIT",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "This provenance record does not grant or alter license rights."
+  },
+  "owner": "VolMax-Studio",
+  "record_id": "urn:volmax:github:VolMax-Studio/CWRU_Bearing_Diagnostics:4b1f40728e5fc8b5f32a9388423e6f737c29332f",
+  "record_type": "volmax.repository-provenance",
+  "record_version": 1,
+  "recorded_at": "2026-10-08T19:21:34+00:00",
+  "repository": "VolMax-Studio/CWRU_Bearing_Diagnostics",
+  "schema": "urn:volmax:provenance:v1",
+  "scope": "Repository identity and baseline commit only; historical tags, releases, evidence, authorship, and existing file bytes are unchanged."
+}
